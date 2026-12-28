@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="360" viewBox="0 0 1080 360" fill="#27213e" font-family="Arial,sans-serif"><title>Sales lesson · illustrative data</title>
+<rect x="0" y="0" width="1080" height="360" rx="0" fill="#fff4e8"/>
+<rect x="0" y="0" width="301" height="360" rx="0" fill="#30234e"/>
+<text x="32" y="54" font-size="21" font-weight="700" fill="#ffb599">LESSON   /   04</text>
+<text x="32" y="107" font-size="43" font-weight="700" fill="white">Sales lab</text>
+<rect x="35" y="158" width="27" height="27" rx="6" fill="#ff9775"/>
+<text x="79" y="180" font-size="25" font-weight="700" fill="white">East</text>
+<path d="M41 171l5 6 10-12" fill="none" stroke="#27213e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35" y="214" width="27" height="27" rx="6" fill="#bdabff"/>
+<text x="79" y="236" font-size="25" font-weight="700" fill="white">West</text>
+<path d="M41 227l5 6 10-12" fill="none" stroke="#27213e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="35" y="270" width="27" height="27" rx="6" fill="#615676"/>
+<text x="79" y="292" font-size="25" font-weight="700" fill="white">North</text>
+<text x="343" y="56" font-size="21" font-weight="700" fill="#27213e">BY DEPARTMENT</text>
+<text x="700" y="56" font-size="21" font-weight="700" fill="#27213e">DAILY TOTAL</text>
+<rect x="368" y="112.0" width="94" height="162.0" rx="7" fill="#c33d36"/>
+<text x="387" y="99.0" font-size="24" font-weight="700" fill="#27213e">¥120</text>
+<text x="386" y="311" font-size="22" font-weight="700" fill="#27213e">East</text>
+<rect x="513" y="166.0" width="94" height="108.0" rx="7" fill="#6743bd"/>
+<text x="532" y="153.0" font-size="24" font-weight="700" fill="#27213e">¥80</text>
+<text x="531" y="311" font-size="22" font-weight="700" fill="#27213e">West</text>
+<path d="M342 274H639M700 274H1036" fill="none" stroke="#d7c9bf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M727 194L864 114L1001 154" fill="none" stroke="#6743bd" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="727" cy="194" r="9" fill="#6743bd"/>
+<text x="705" y="172" font-size="22" font-weight="700" fill="#27213e">¥40</text>
+<text x="705" y="311" font-size="22" font-weight="700" fill="#27213e">Mon</text>
+<circle cx="864" cy="114" r="9" fill="#6743bd"/>
+<text x="842" y="92" font-size="22" font-weight="700" fill="#27213e">¥100</text>
+<text x="842" y="311" font-size="22" font-weight="700" fill="#27213e">Tue</text>
+<circle cx="1001" cy="154" r="9" fill="#6743bd"/>
+<text x="979" y="132" font-size="22" font-weight="700" fill="#27213e">¥60</text>
+<text x="979" y="311" font-size="22" font-weight="700" fill="#27213e">Wed</text>
+</svg>

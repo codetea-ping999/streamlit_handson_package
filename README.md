@@ -1,7 +1,31 @@
 # Streamlit ハンズオン教材
 
-Pythonのみでウェブアプリケーションを開発するためのハンズオン教材です。  
-**マルチページアプリ `app.py` の中で、基礎から応用までのレッスンと3つの完成版プロジェクトを体験できます。**
+Build a sales dashboard in Python, then explore three projects covering weather, inventory and customer analytics. The lessons and interface are in Japanese.
+
+Python の基礎から一歩進んで、操作できる売上ダッシュボードを作ります。7つのレッスンと、天気・在庫・顧客分析の3つの作例をサイドバーから選べます。
+
+![Lesson 04 — select two departments and compare their sales by day](sales-flow.svg)
+
+*Original illustration using fictional sales figures / 架空の売上を使った説明図です。実際の画面や教材の数値とは異なります。*
+
+## Quick start / 最短起動
+
+Use Python 3.10+ in an activated virtual environment at the repository root. Open the URL printed by Streamlit, usually [localhost:8501](http://localhost:8501).
+
+Python 3.10 以上を推奨します。リポジトリ直下で仮想環境を有効にし、次を実行して表示された URL を開きます。OS 別の手順は下の「クイックスタート」にあります。
+
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+## Try lesson 04 / 売上分析を試す
+
+1. **04 売上分析** — Open the [sales lesson](app_pages/04_sales_dashboard.py). It loads `data/sample_sales.csv` automatically. 同梱の CSV を使うため、ファイルのアップロードは不要です。
+2. **部署で絞り込み** — Keep one department selected and compare total sales with the all-department view. 部署を1つだけ残し、全部署を選んだときと合計売上を比べます。
+3. **Charts / グラフ** — Read the bars by department and the line by day. 棒グラフで部署別の規模を、折れ線で日別の変化を確認します。
+
+**Limits / 制限** — Clearing all departments pauses the lesson until you select one again. Lesson 08 uses mock weather data. Live API access is unverified. 部署をすべて外すと警告が出て集計が止まります。天気予報の作例は模擬データで動作し、実際の API 接続は未確認です。
 
 ## 📚 このコースで学べること
 
@@ -113,7 +137,7 @@ streamlit run app.py
 streamlit run app.py
 ```
 
-上記コマンドでアプリを起動すると、左側のサイドバーからすべてのレッスン・プロジェクトへ移動できます。各ページは `sample_code/` の同名ファイルを単体実行しても同じ内容を確認できます。
+上記コマンドでアプリを起動すると、左側のサイドバーからすべてのレッスン・プロジェクトへ移動できます。レッスン01〜07は `sample_code/` の同名ファイルを単体実行しても同じ内容を確認できます。
 
 ### 基礎講座（レッスン01〜03）
 
@@ -219,8 +243,3 @@ A：`sample_code_answers/`フォルダーに全演習問題の実装例が用意
 - このコースは講義スライド「Pythonのみでウェブアプリケーション入門（Streamlit）」に対応しています
 - 実装の詳細は [HANDSON_GUIDE.md](HANDSON_GUIDE.md) に記載されています
 - 環境構築や実行時のエラーについては、ガイドの「12. よくあるエラーと対処」を参照してください
-# streamlit_handson_package
-# streamlit_handson_package
-# streamlit_handson_package
-# streamlit_handson_package
-# streamlit_handson_package
